@@ -35,7 +35,7 @@ powershell -ExecutionPolicy Bypass -File .\run.ps1
 
 Runs a quantized INT8 2-layer Convolutional Neural Network (`Conv2D 3x3 + ReLU` → `Conv2D 1x1 + ReLU`) on the **Ethos-U85 (256 MACs/cycle)** NPU at `0x50004000`, using a Vela 5.3.0 / Regor-compiled command stream (`npu_demo/cnn_model.h`) and shared ISRAM (`0x31000000`) tensor arena.
 
-- **Architecture & Execution Flow PDF**: [docs/npu_execution_flow.pdf](docs/npu_execution_flow.pdf) (Page 1: System Block Diagram, Page 2: CPU Boot → ROM Weights/Cmds → NPU Processing → Shared ISRAM Output → Semihosting Print)
+- **Architecture & Execution Flow PDF**: [docs/npu_execution_flow.pdf](docs/npu_execution_flow.pdf) (Page 1: System Block Diagram, Page 2: Compilers & `build.ps1`/`run.ps1` Breakdown, Page 3: CPU Boot → ROM Weights/Cmds → NPU Processing → Shared ISRAM Output → Semihosting Print)
 
 From PowerShell in `npu_demo/`:
 
